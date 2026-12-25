@@ -28,11 +28,6 @@ Today, through Recoil Labs, I'm building products across digital finance, blockc
 I don't see software engineering, developer relations and technical leadership as completely separate disciplines. My experience sits at their intersection. I enjoy understanding difficult technical problems, building practical solutions and helping other people get value from the technology. </p>
 
 ---
-### 👨‍💻 Blogs:
-- 🤔 Medium https://medium.com/@gino.osahon
-- 🤔 Hackanoon https://hackernoon.com/u/ginowine
-
----
 
 ### :hammer_and_wrench: Languages, Skills, and Tools:
 <div>
