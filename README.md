@@ -13,25 +13,19 @@
 <h1 align="center">Hi there 👋, I'm Gino</h1>
 <p align="center">
 
-I'm a Software Engineer, Developer Relations Leader, and Founder building products that make technology more accessible and useful.
+#
 
-Over the past decade, I've worked across Web2 and Web3, building software, developer platforms, technical documentation, open-source infrastructure, and communities that help developers learn, build, and adopt emerging technologies.
+I am a software engineer and technology builder with over 12 years of experience working across software engineering, developer relations, developer experience, blockchain infrastructure and emerging technologies.
 
-I enjoy designing scalable systems and turning complex technologies into practical tools and experiences. My work sits at the intersection of **engineering, developer experience, community, and product development**.
+My career has been shaped by one consistent interest: building technology and making it easier for people to use.
 
-I'm currently building products through **Recoil Labs**, including:
+I've worked with technology companies and ecosystems including IOTA Foundation and Rootstock Labs, helping developers understand complex platforms through documentation, developer tooling, SDK integrations, technical education and community programmes.
 
-* **RecoilPay** — an intent-based execution platform designed to simplify how users interact with digital assets, liquidity, payment infrastructure, and multichain ecosystems.
-* **CivicOS** — an open civic operating system designed to help governments, universities, NGOs, and communities improve participation, transparency, accountability, and access to civic services.
+I've also spent years building software myself. From designing backend services and integrating payment systems to developing cross-chain applications and AI-powered products, I've worked across the engineering process, from an initial idea to a working product.
 
-My background spans software engineering, developer relations, technical documentation, blockchain infrastructure, smart contracts, developer education, and community building.
+Today, through Recoil Labs, I'm building products across digital finance, blockchain infrastructure, AI and civic technology.
 
-I believe great technology is not just about what we build. It's about how easily people can understand it, use it, and build on top of it.
-
-**Mantra:**
-
-> *"A good DevRel Engineer or Developer Advocate should also be a good Software Engineer."*
- </p>
+I don't see software engineering, developer relations and technical leadership as completely separate disciplines. My experience sits at their intersection. I enjoy understanding difficult technical problems, building practical solutions and helping other people get value from the technology. </p>
 
 ---
 ### 👨‍💻 Blogs:
