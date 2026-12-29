@@ -14,8 +14,7 @@
 <p align="center">
 
 #
-
-> I am a software engineer and technology builder with 12+ years of experience in software engineering, DevRel, developer experience, and blockchain infrastructure. I focus on building technology and making it easier to use. At ecosystems like IOTA Foundation and Rootstock Labs, I supported developers through docs, tooling, SDKs, and education. From backend systems to AI and cross-chain apps, I build end to end. Today, I build digital finance, AI, and civic tech products at Recoil Labs. </p>
+I am a software engineer and technology builder with 12+ years of experience in software engineering, DevRel, developer experience, and blockchain infrastructure. I focus on building technology and making it easier to use. At ecosystems like IOTA Foundation and Rootstock Labs, I supported developers through docs, tooling, SDKs, and education. From backend systems to AI and cross-chain apps, I build end to end. Today, I build digital finance, AI, and civic tech products at Recoil Labs. </p>
 
 ---
 
